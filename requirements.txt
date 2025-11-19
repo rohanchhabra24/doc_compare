@@ -1,0 +1,11 @@
+sentence-transformers
+torch           # sentence-transformers will require torch
+PyPDF2
+numpy
+pandas
+matplotlib
+streamlit
+streamlit-aggrid
+plotly
+streamlit-plotly-events
+scikit-learn

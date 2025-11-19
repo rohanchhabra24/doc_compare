@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+*.sqlite
+comparison_output/
+.emb_cache/
+.vscode/
+.DS_Store
+*.log
